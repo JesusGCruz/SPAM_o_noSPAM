@@ -29,5 +29,10 @@ namespace SPAMnoSPAM
             txtMessage.Focus();
             lblResult.Visible = false;
         }
+
+        private void btnClose_Click(object sender, EventArgs e)
+        {
+            Close();
+        }
     }
 }
